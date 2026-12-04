@@ -5,10 +5,10 @@
 The server is officially online and ready.  
 Once purchased, your fully branded solution will be set up and ready for delivery in **less than 5 hours**.
 
-- ✅ Your own application name
-- ✅ Your own logo and branding
-- ✅ Your own licensing system
-- ✅ Your own server setup
+- ✅ **No PC / No ADB Required** — 100% on-device Samsung app
+- ✅ **No need to disable Google Play Protect**
+- ✅ Your own application name, logo & branding
+- ✅ Your own licensing system & independent server setup
 - ✅ Ready for commercial operation
 
 *Exclusively available to developers, GSM tool owners, and businesses providing authorized device servicing.*
@@ -20,6 +20,19 @@ Once purchased, your fully branded solution will be set up and ready for deliver
   &nbsp;&nbsp;&nbsp;
   <img src="completed.png" alt="TFastKG Completed" width="240" />
 </p>
+
+---
+
+## 🔥 Tested & Supported Samsung Models
+
+- **Samsung S26 Ultra** & **S24 Ultra**
+- **Samsung X306B** — Security Patch `2026/01`
+- **Samsung A17 5G** — Security Patch `2026/05`, `2026/09`
+- **Samsung A075F** — Security Patch `2025/08`
+- **Samsung A165F** — Security Patch `2025/07` & Android 17
+
+> **⚠️ Important Compatibility Note (KG30 Devices):**  
+> Designed for the **January 26th security patch and later versions**. For **Samsung A17, A57, S26, and other KG30 devices**, we strongly recommend performing the procedure **ONLY when the device is in `LOCKED (01)` status**.
 
 ---
 
@@ -42,11 +55,6 @@ Complete ownership and customization of your purchased code, branding, server, l
 
 ### 2️⃣ Custom Branded Build
 Your own application name, logo, server, and licence management system, without access to the core source code.
-
----
-
-## ⚠️ Development Status
-Tested on **Samsung Galaxy A16 (`SM-A165F`)** — Android 17. End-to-end testing on Knox Guard enrolled devices.
 
 ---
 
