@@ -1,37 +1,60 @@
-# TFast KG BYPASS — App-Only Solution (No ADB Required)
+# 🚀 TFastKG — App-Only Solution (No ADB Required)
 
-**Fast, clean, 100% on-device Knox Guard service for Samsung Galaxy smartphones — no PC, no USB cable, and no ADB required.**
+**Developed by TFast Digital Agency** ([tfastdigital.com](https://tfastdigital.com/))
 
-Developed by **TFast Digital Agency** ([tfastdigital.com](https://tfastdigital.com/))
+The server is officially online and ready.  
+Once purchased, your fully branded solution will be set up and ready for delivery in **less than 5 hours**.
+
+- ✅ Your own application name
+- ✅ Your own logo and branding
+- ✅ Your own licensing system
+- ✅ Your own server setup
+- ✅ Ready for commercial operation
+
+*Exclusively available to developers, GSM tool owners, and businesses providing authorized device servicing.*
 
 ---
 
 <p align="center">
-  <img src="preview.png" alt="TFastKG App Preview" width="280" />
+  <img src="preview.png" alt="TFastKG Main Screen" width="240" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="completed.png" alt="TFastKG Completed" width="240" />
 </p>
 
-## Why Choose TFast KG BYPASS?
+---
 
-- **App-Only Workflow (No ADB / No PC)**: Everything runs directly on the Samsung phone through the TFastKG app — no computer, drivers, or ADB commands needed.
-- **Built Exclusively for Samsung Galaxy**: Designed for Samsung devices across Android 10 – 17.
-- **One-Tap Activation & Execution**: Enter your 8-character license key, tap **ACTIVATE**, and tap **RUN**.
-- **24/7 Automated Telegram Bot**: Instant license activation, status checks, and support via [@tfastkgbot](https://t.me/tfastkgbot).
-- **Safe User Data Reset**: Includes a built-in user data reset option for personal apps, accounts, and media.
-- **Step-by-Step Visual Guide**: Complete 19-step setup walkthrough available on our official portal.
+## 📦 Package Includes
+
+- Independent Node.js licence server
+- Automated Telegram licensing & admin bot
+- IMEI-based licence management
+- Licence generation, unbinding, and revocation
+- Global kill switch, version control & device banning
+- Device Admin & safe user data reset
+- Full deployment and build documentation
 
 ---
 
-## Quick Start
+## 🛒 Two Purchase Options
 
-1. Visit the official portal: **[kg.tfastunlocker.com](https://kg.tfastunlocker.com/)**
-2. Follow the setup instructions and download **TFastKG**.
-3. Get your activation key from **[@tfastkgbot](https://t.me/tfastkgbot)**.
-4. Open **TFastKG**, enter your key, tap **ACTIVATE**, and tap **RUN**.
+### 1️⃣ Full Source Code
+Complete ownership and customization of your purchased code, branding, server, licensing infrastructure, and pricing.
+
+### 2️⃣ Custom Branded Build
+Your own application name, logo, server, and licence management system, without access to the core source code.
 
 ---
 
-## Official Links
+## ⚠️ Development Status
+Tested on **Samsung Galaxy A16 (`SM-A165F`)** — Android 17. End-to-end testing on Knox Guard enrolled devices.
 
-- **Official Portal & Download**: [https://kg.tfastunlocker.com/](https://kg.tfastunlocker.com/)
-- **Activation & Support Bot**: [https://t.me/tfastkgbot](https://t.me/tfastkgbot)
-- **Developer**: [TFast Digital Agency](https://tfastdigital.com/)
+---
+
+## 🔗 Official Links & Contact
+
+- 🌐 **Server / Portal**: [https://kg.tfastunlocker.com/](https://kg.tfastunlocker.com/)
+- 📲 **WhatsApp**: [https://wa.me/256751399620](https://wa.me/256751399620)
+- 📢 **Telegram Channel**: [https://t.me/tfasthub](https://t.me/tfasthub)
+- 🤖 **Activation Bot**: [https://t.me/tfastkgbot](https://t.me/tfastkgbot)
+
+**TFast Digital Agency** — *Delivering Future IT Solutions Today.*
