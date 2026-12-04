@@ -56,6 +56,8 @@ Complete ownership and customization of your purchased code, branding, server, l
 ### 2️⃣ Custom Branded Build
 Your own application name, logo, server, and licence management system, without access to the core source code.
 
+> **Note:** Additional improvements, custom features, and dedicated support/maintenance are available and can be discussed upon agreement on terms.
+
 ---
 
 ## 🔗 Official Links & Contact
